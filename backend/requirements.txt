@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pgvector
+python-dotenv
+email-validator
+google-genai
+python-jose[cryptography]
+bcrypt
+python-multipart
+pydantic
